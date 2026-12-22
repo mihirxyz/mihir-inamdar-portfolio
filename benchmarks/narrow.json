@@ -1,0 +1,135 @@
+{
+  "chrome": "159.0.8154.108",
+  "width": "390",
+  "height": "844",
+  "results": [
+    {
+      "renderer": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fcp": 968,
+      "load": 217.19999998807907,
+      "lcp": 968,
+      "cls": 0,
+      "size": 1100920,
+      "hero": {
+        "fps": 60.1,
+        "p95ms": 17.1,
+        "over33": 0,
+        "frames": 145,
+        "slow": []
+      },
+      "silk": {
+        "fps": 56.4,
+        "p95ms": 17,
+        "over33": 2,
+        "frames": 170,
+        "slow": [
+          [
+            480,
+            150
+          ],
+          [
+            632,
+            67
+          ]
+        ]
+      },
+      "projects": {
+        "fps": 53.7,
+        "p95ms": 17,
+        "over33": 4,
+        "frames": 296,
+        "slow": [
+          [
+            1505,
+            150
+          ],
+          [
+            2388,
+            200
+          ],
+          [
+            2609,
+            150
+          ],
+          [
+            2782,
+            116
+          ]
+        ]
+      },
+      "long": [
+        117,
+        98
+      ],
+      "timings": [
+        268,
+        1050
+      ],
+      "clsEnd": 0
+    },
+    {
+      "renderer": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fcp": 256,
+      "load": 77.5,
+      "lcp": 256,
+      "cls": 0,
+      "size": 1100920,
+      "hero": {
+        "fps": 60,
+        "p95ms": 17,
+        "over33": 0,
+        "frames": 145,
+        "slow": []
+      },
+      "silk": {
+        "fps": 60.1,
+        "p95ms": 16.8,
+        "over33": 0,
+        "frames": 181,
+        "slow": []
+      },
+      "projects": {
+        "fps": 60,
+        "p95ms": 17.1,
+        "over33": 0,
+        "frames": 331,
+        "slow": []
+      },
+      "long": [],
+      "timings": [],
+      "clsEnd": 0
+    },
+    {
+      "renderer": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fcp": 256,
+      "load": 65.2999999821186,
+      "lcp": 256,
+      "cls": 0,
+      "size": 1100920,
+      "hero": {
+        "fps": 60.1,
+        "p95ms": 17,
+        "over33": 0,
+        "frames": 145,
+        "slow": []
+      },
+      "silk": {
+        "fps": 60,
+        "p95ms": 17,
+        "over33": 0,
+        "frames": 181,
+        "slow": []
+      },
+      "projects": {
+        "fps": 60.1,
+        "p95ms": 17.1,
+        "over33": 0,
+        "frames": 331,
+        "slow": []
+      },
+      "long": [],
+      "timings": [],
+      "clsEnd": 0
+    }
+  ]
+}

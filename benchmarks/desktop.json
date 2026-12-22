@@ -1,0 +1,147 @@
+{
+  "chrome": "159.0.8154.108",
+  "width": "1440",
+  "height": "900",
+  "results": [
+    {
+      "renderer": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fcp": 952,
+      "load": 189.60000002384186,
+      "lcp": 952,
+      "cls": 0.000020666554140946503,
+      "size": 1100920,
+      "hero": {
+        "fps": 60.1,
+        "p95ms": 17,
+        "over33": 0,
+        "frames": 145,
+        "slow": []
+      },
+      "silk": {
+        "fps": 54.1,
+        "p95ms": 17,
+        "over33": 4,
+        "frames": 163,
+        "slow": [
+          [
+            185,
+            50
+          ],
+          [
+            252,
+            67
+          ],
+          [
+            356,
+            200
+          ],
+          [
+            543,
+            50
+          ]
+        ]
+      },
+      "projects": {
+        "fps": 54.4,
+        "p95ms": 17.1,
+        "over33": 5,
+        "frames": 300,
+        "slow": [
+          [
+            1201,
+            100
+          ],
+          [
+            2315,
+            167
+          ],
+          [
+            2496,
+            133
+          ],
+          [
+            2722,
+            117
+          ],
+          [
+            2827,
+            50
+          ]
+        ]
+      },
+      "long": [
+        103,
+        90
+      ],
+      "timings": [
+        241,
+        1035
+      ],
+      "clsEnd": 0.000020666554140946503
+    },
+    {
+      "renderer": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fcp": 276,
+      "load": 77,
+      "lcp": 276,
+      "cls": 0.000020666554140946503,
+      "size": 1100920,
+      "hero": {
+        "fps": 60.1,
+        "p95ms": 17,
+        "over33": 0,
+        "frames": 145,
+        "slow": []
+      },
+      "silk": {
+        "fps": 60.1,
+        "p95ms": 17,
+        "over33": 0,
+        "frames": 181,
+        "slow": []
+      },
+      "projects": {
+        "fps": 59.9,
+        "p95ms": 17,
+        "over33": 0,
+        "frames": 330,
+        "slow": []
+      },
+      "long": [],
+      "timings": [],
+      "clsEnd": 0.000020666554140946503
+    },
+    {
+      "renderer": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fcp": 300,
+      "load": 76.30000001192093,
+      "lcp": 300,
+      "cls": 0.000020666554140946503,
+      "size": 1100920,
+      "hero": {
+        "fps": 60,
+        "p95ms": 17,
+        "over33": 0,
+        "frames": 145,
+        "slow": []
+      },
+      "silk": {
+        "fps": 60.1,
+        "p95ms": 16.9,
+        "over33": 0,
+        "frames": 181,
+        "slow": []
+      },
+      "projects": {
+        "fps": 60.1,
+        "p95ms": 16.9,
+        "over33": 0,
+        "frames": 331,
+        "slow": []
+      },
+      "long": [],
+      "timings": [],
+      "clsEnd": 0.000020666554140946503
+    }
+  ]
+}

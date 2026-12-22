@@ -1,0 +1,13 @@
+node_modules
+dist
+.qa
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+.vercel/
+Thumbs.db

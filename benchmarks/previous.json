@@ -1,0 +1,100 @@
+{
+  "chrome": "159.0.8154.108",
+  "width": "1440",
+  "height": "900",
+  "results": [
+    {
+      "renderer": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fcp": 1116,
+      "load": 302.69999998807907,
+      "lcp": 1116,
+      "cls": 0.000020666554140946503,
+      "size": 898939,
+      "hero": {
+        "fps": 60.1,
+        "p95ms": 17,
+        "over33": 0,
+        "frames": 145
+      },
+      "silk": {
+        "fps": 56.4,
+        "p95ms": 17.3,
+        "over33": 2,
+        "frames": 170
+      },
+      "projects": {
+        "fps": 57.9,
+        "p95ms": 16.8,
+        "over33": 4,
+        "frames": 319
+      },
+      "long": [
+        542,
+        133
+      ],
+      "clsEnd": 0.000020666554140946503
+    },
+    {
+      "renderer": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fcp": 360,
+      "load": 101.19999998807907,
+      "lcp": 360,
+      "cls": 0.000020666554140946503,
+      "size": 898939,
+      "hero": {
+        "fps": 60.1,
+        "p95ms": 16.8,
+        "over33": 0,
+        "frames": 145
+      },
+      "silk": {
+        "fps": 60.1,
+        "p95ms": 16.9,
+        "over33": 0,
+        "frames": 181
+      },
+      "projects": {
+        "fps": 59.5,
+        "p95ms": 17,
+        "over33": 1,
+        "frames": 328
+      },
+      "long": [
+        52,
+        60
+      ],
+      "clsEnd": 0.000020666554140946503
+    },
+    {
+      "renderer": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fcp": 280,
+      "load": 82.19999998807907,
+      "lcp": 280,
+      "cls": 0.000020666554140946503,
+      "size": 898939,
+      "hero": {
+        "fps": 60.1,
+        "p95ms": 17.1,
+        "over33": 0,
+        "frames": 145
+      },
+      "silk": {
+        "fps": 60,
+        "p95ms": 17,
+        "over33": 0,
+        "frames": 181
+      },
+      "projects": {
+        "fps": 59.9,
+        "p95ms": 17,
+        "over33": 0,
+        "frames": 330
+      },
+      "long": [
+        66,
+        118
+      ],
+      "clsEnd": 0.000020666554140946503
+    }
+  ]
+}
